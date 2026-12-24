@@ -1,0 +1,11 @@
+# Txxx — Task
+- Status:
+- Goal and related requirements/ADR/contracts:
+- Approved scope / explicit non-goals:
+- Allowed paths:
+- Relevant knowledge paths and versions:
+- Dependencies / blockers:
+- Acceptance criteria:
+- Verification commands and required gates:
+- Review/test evidence:
+- Human acceptance and outstanding risks:
