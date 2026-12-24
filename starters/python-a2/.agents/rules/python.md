@@ -1,0 +1,3 @@
+# Python rule (load only when applicable)
+
+Inspect the runtime and pyproject.toml before choosing syntax; minimum Python 3.10. Use typed public contracts, dataclasses for value/entity data where useful, explicit exceptions and resource management. Standard library only in baseline. New frameworks/dependencies require documented need and version-specific verification. No clock/database/CLI imports in domain; use injected clock/port. Format/readability should be proportional; avoid magic values and speculative interfaces. Run python scripts/check.py; if adding a lint/type checker, choose and document its actual supported version with the team.

@@ -41,7 +41,22 @@ flowchart TD
 | [Templates](templates/project/README.md) | Project blueprints and document contracts |
 | [Example](examples/task-management/README.md) | Illustrative task-management design |
 
-## Quick start
+## Download and use
+
+- [Engineer’s handbook (English)](guides/README.en.md) · [工程师手册（中文）](guides/README.md)
+- [Python A2 runnable starter](starters/python-a2/README.md): complete domain/application/infrastructure/interface example, docs and test suite.
+- Create a new standalone project from the repository root:
+
+```sh
+python scripts/init_project.py my-project --starter python-a2
+cd my-project
+python scripts/check.py
+python scripts/run.py --db demo.db create T1 "Write contract" alice
+```
+
+The starter copies into a new directory only; it does not overwrite existing projects. A standalone ZIP can be distributed separately. See its README for actual scope and limits.
+
+## Quick start — methodology
 
 1. Identify the existing project's language, architecture and relevant rules.
 2. Select A1, A2 or A3 according to actual complexity, not prestige.
@@ -53,6 +68,6 @@ Run the repository's structural checks with `python -m unittest discover -s test
 
 ## Status
 
-v0.1.0 foundation draft: a methodology and reusable templates, not a production-tested agent runtime. The task-management example is illustrative. Harness-specific automation, runnable language projects and empirical validation are future work.
+v0.2.0 local candidate: detailed handbook and one runnable Python A2 starter. No production-grade agent runtime or independent third-party review is claimed. Rust and other language starters and harness integration remain future work.
 
 See [CONTRIBUTING](CONTRIBUTING.md).

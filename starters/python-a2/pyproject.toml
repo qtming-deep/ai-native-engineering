@@ -1,0 +1,6 @@
+[project]
+name = "taskflow"
+version = "0.2.0"
+description = "Runnable reference for AI-native A2 engineering"
+requires-python = ">=3.10"
+dependencies = []

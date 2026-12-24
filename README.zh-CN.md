@@ -28,6 +28,19 @@
 9. [标准工程模板](templates/project/README.md)
 10. [任务管理系统示例](examples/task-management/README.md)
 
+## 下载与实际使用
+
+- [详细工程师手册：是什么、为什么、怎么做](guides/README.md)
+- [Python A2 可运行工程](starters/python-a2/README.md)
+- 初始化新的独立项目（不会覆盖已有目录）：
+
+```sh
+python scripts/init_project.py my-project --starter python-a2
+cd my-project
+python scripts/check.py
+python scripts/run.py --db demo.db create T1 "编写契约" alice
+```
+
 ## 当前版本
 
-v0.1.0 是方法论与模板基础版。示例为设计演示，不声称已经完成生产验证。执行 `python -m unittest discover -s tests -v` 可验证仓库结构与示例契约的一致性。
+v0.2.0 本地候选版包含详细手册及可运行 Python A2 模板；不是生产级系统，尚未独立审查。Rust 等语言模板后续实现。执行 `python -m unittest discover -s tests -v` 可验证仓库结构与示例契约的一致性。

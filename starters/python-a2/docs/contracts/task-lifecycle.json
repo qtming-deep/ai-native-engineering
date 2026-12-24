@@ -1,0 +1,15 @@
+{
+  "id": "CT-001",
+  "requirement": "REQ-001",
+  "initial": "Pending",
+  "states": ["Pending", "In Progress", "Completed", "Cancelled"],
+  "transitions": {
+    "Pending": ["In Progress", "Cancelled"],
+    "In Progress": ["Completed", "Cancelled"],
+    "Completed": [],
+    "Cancelled": []
+  },
+  "completion_timestamp": "UTC ISO-8601 on Completed only",
+  "invalid_transition": "reject without mutation",
+  "cli": {"success_exit": 0, "failure_exit": 2}
+}
